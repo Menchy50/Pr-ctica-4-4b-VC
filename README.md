@@ -19,7 +19,7 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
   - Estructuración y validación de un dataset personalizado compuesto por imágenes de vehículos con sus respectivas etiquetas formateadas para YOLO.
   - Configuración y entrenamiento local en entornos de Anaconda (`VC_P4`), gestionando la concurrencia y variables de entorno de OpenMP (`KMP_DUPLICATE_LIB_OK`).
 - **Resultado:**
-  Está en el video Demo_YOLO.mp4
+  Está en el video P4/Demo_YOLO.mp4
 
 ---
 
@@ -49,7 +49,7 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
 
 - **Conclusión:** PaddleOCR es claramente más preciso. SmolVLM es algo más rápido, pero en la mayoría de las imágenes no llega a leer la matrícula. Se utilizó la versión pequeña del modelo (500M), a resolución reducida y con la imagen completa, donde la matrícula ocupa muy pocos píxeles. Para leer matrículas, PaddleOCR es la mejor opción de las dos.
 - **Datos:**
-  Están en el archivo llamado Comparacion.csv
+  Están en el archivo llamado P4/Comparacion.csv
 
 ---
 
