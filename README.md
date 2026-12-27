@@ -35,7 +35,7 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
 - **Descripción:** Análisis comparativo del tiempo de inferencia y la precisión en la lectura de caracteres entre ambos sistemas, e integración del sistema en vídeo.
 - **Metodología y Funcionamiento:**
   - Integración del pipeline completo en vídeo: detección de la matrícula mediante YOLO y envío del recorte al motor de OCR.
-  - Ampliación de la comparativa respecto a la versión anterior: de 10 imágenes a 66 con PaddleOCR y 43 con SmolVLM. En la comparativa, los modelos reciben la imagen completa, no el recorte de la matrícula.
+  - Ampliación de la comparativa respecto a la versión anterior: de 10 imágenes a 66 con PaddleOCR y 66 con SmolVLM. En la comparativa, los modelos reciben la imagen completa, no el recorte de la matrícula.
   - Sincronización del almacenamiento de archivos pesados y secuencias de vídeo mediante **Git LFS** (*Large File Storage*) en el repositorio.
 - **Métricas:**
   - **Precisión:** porcentaje de matrículas leídas exactamente igual que la real (aciertos / total de imágenes × 100).
