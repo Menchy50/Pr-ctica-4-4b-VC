@@ -1,4 +1,4 @@
-Imagen,Matricula_Real,PaddleOCR_Texto,PaddleOCR_Tiempo,PaddleOCR_Acierto,SmolLVM_Texto,SmolLVM_Tiempo,SmolLVM_Acierto
+Imagen,Matricula_Real,PaddleOCR_Texto,PaddleOCR_Tiempo(segundos),PaddleOCR_Acierto,SmolLVM_Texto,SmolLVM_Tiempo(segudos),SmolLVM_Acierto
 matricula14.jpeg,6159 DTT,6159 DTTE,7.16,0,6159 DTT,251.91,1
 1 (25).jpeg,9933 HMG,9933 HMG,4.18,1,9933H MG,142.76,0
 3d423402-769c-4f15-851d-fbd6dedef654.jpg,4403 MYN,4403MYNAPRENDIZE,11.45,0,4403 MYN,148.398,1
