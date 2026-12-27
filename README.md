@@ -19,7 +19,7 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
   - Estructuración y validación de un dataset personalizado compuesto por imágenes de vehículos con sus respectivas etiquetas formateadas para YOLO.
   - Configuración y entrenamiento local en entornos de Anaconda (`VC_P4`), gestionando la concurrencia y variables de entorno de OpenMP (`KMP_DUPLICATE_LIB_OK`).
 - **Resultado:**
-  Está en el video P4/Demo_YOLO.mp4
+  Está en el video P4/Enlace_video.txt
 
 ---
 
