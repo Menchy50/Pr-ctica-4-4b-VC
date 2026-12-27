@@ -40,14 +40,12 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
 - **Métricas:**
   - **Precisión:** porcentaje de matrículas leídas exactamente igual que la real (aciertos / total de imágenes × 100).
   - **Latencia:** tiempo medio de procesamiento por imagen, en segundos, ejecutando en CPU.
-- **Resultados sobre las mismas 43 imágenes:**
+- **Resultados sobre las mismas 66 imágenes:**
 
   | Modelo | Aciertos | Precisión | Latencia media |
   |---|---|---|---|
-  | **PaddleOCR** | 27 / 43 | **62,79 %** | 20,36 s |
-  | **SmolVLM-500M-Instruct** | 2 / 43 | 4,65 % | **13,86 s** |
-
-  Sobre el total de 66 imágenes, PaddleOCR obtiene una precisión del **65,15 %** y una latencia media de **18,16 s**.
+  | **PaddleOCR** | 43 / 66 | **65,15 %** | 18,15 s |
+  | **SmolVLM-500M-Instruct** | 29 / 66 | 43,94 % | **218,31 s** |
 
 - **Conclusión:** PaddleOCR es claramente más preciso. SmolVLM es algo más rápido, pero en la mayoría de las imágenes no llega a leer la matrícula. Se utilizó la versión pequeña del modelo (500M), a resolución reducida y con la imagen completa, donde la matrícula ocupa muy pocos píxeles. Para leer matrículas, PaddleOCR es la mejor opción de las dos.
 - **Datos:**
