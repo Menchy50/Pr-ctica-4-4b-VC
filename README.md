@@ -47,7 +47,7 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
   | **PaddleOCR** | 43 / 66 | **65,15 %** | 18,15 s |
   | **SmolVLM-500M-Instruct** | 29 / 66 | 43,94 % | **218,31 s** |
 
-- **Conclusión:** PaddleOCR es claramente más preciso. SmolVLM es algo más rápido, pero en la mayoría de las imágenes no llega a leer la matrícula. Se utilizó la versión pequeña del modelo (500M), a resolución reducida y con la imagen completa, donde la matrícula ocupa muy pocos píxeles. Para leer matrículas, PaddleOCR es la mejor opción de las dos.
+- **Conclusión:** PaddleOCR es claramente más preciso. SmolVLM es bastante más lento, pero en la mayoría de las imágenes no llega a leer la matrícula. Se utilizó la versión pequeña del modelo (500M), a resolución reducida y con la imagen completa, donde la matrícula ocupa muy pocos píxeles. Para leer matrículas, PaddleOCR es la mejor opción de las dos.
 - **Datos:**
   Están en el archivo llamado P4/Comparacion.csv
 
