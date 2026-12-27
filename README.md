@@ -24,20 +24,34 @@ Este repositorio contiene el desarrollo de la cuarta práctica de Visión por Co
 ---
 
 ### Tarea 2: Extracción de Texto: PaddleOCR (Clásico) vs SmolVLM (Multimodal)
-- **Descripción:** Procesamiento y lectura de los caracteres contenidos en los recortes de matrículas obtenidos por el detector.
+- **Descripción:** Lectura de los caracteres de las matrículas con dos enfoques distintos.
 - **Metodología y Funcionamiento:**
   - **PaddleOCR:** Sistema clásico optimizado para la localización y reconocimiento secuencial de texto de manera local y ligera.
-  - **SmolVLM:** Evaluación de un modelo multimodal(VLM) ejecutados para interpretar de forma directa y semántica la imagen de la matrícula.
+  - **SmolVLM:** Evaluación de un modelo multimodal (VLM) ejecutado para interpretar de forma directa y semántica la imagen del vehículo.
 
 ---
 
 ### Tarea 3: Evaluación de Rendimiento e Inferencia en Vídeo
-- **Descripción:** Análisis comparativo del tiempo de inferencia y la precisión en la lectura de caracteres entre ambos sistemas sobre secuencias de vídeo.
+- **Descripción:** Análisis comparativo del tiempo de inferencia y la precisión en la lectura de caracteres entre ambos sistemas, e integración del sistema en vídeo.
 - **Metodología y Funcionamiento:**
-  - Integración del pipeline completo: Detección de la matrícula mediante YOLO y envío del recorte al motor de OCR correspondiente.
+  - Integración del pipeline completo en vídeo: detección de la matrícula mediante YOLO y envío del recorte al motor de OCR.
+  - Ampliación de la comparativa respecto a la versión anterior: de 10 imágenes a 66 con PaddleOCR y 43 con SmolVLM. En la comparativa, los modelos reciben la imagen completa, no el recorte de la matrícula.
   - Sincronización del almacenamiento de archivos pesados y secuencias de vídeo mediante **Git LFS** (*Large File Storage*) en el repositorio.
-- **Resultado:**
-  Está en el archivo llamado Comparacion.csv
+- **Métricas:**
+  - **Precisión:** porcentaje de matrículas leídas exactamente igual que la real (aciertos / total de imágenes × 100).
+  - **Latencia:** tiempo medio de procesamiento por imagen, en segundos, ejecutando en CPU.
+- **Resultados sobre las mismas 43 imágenes:**
+
+  | Modelo | Aciertos | Precisión | Latencia media |
+  |---|---|---|---|
+  | **PaddleOCR** | 27 / 43 | **62,79 %** | 20,36 s |
+  | **SmolVLM-500M-Instruct** | 2 / 43 | 4,65 % | **13,86 s** |
+
+  Sobre el total de 66 imágenes, PaddleOCR obtiene una precisión del **65,15 %** y una latencia media de **18,16 s**.
+
+- **Conclusión:** PaddleOCR es claramente más preciso. SmolVLM es algo más rápido, pero en la mayoría de las imágenes no llega a leer la matrícula. Se utilizó la versión pequeña del modelo (500M), a resolución reducida y con la imagen completa, donde la matrícula ocupa muy pocos píxeles. Para leer matrículas, PaddleOCR es la mejor opción de las dos.
+- **Datos:**
+  Están en el archivo llamado Comparacion.csv
 
 ---
 
